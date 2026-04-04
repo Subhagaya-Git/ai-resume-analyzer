@@ -21,8 +21,8 @@
 /* මෙය තාවකාලිකව ඉවත් කර හෝ වෙනස් කර බලන්න */
 html,
 body {
-  /* @apply bg-white;  <-- මෙය comment කරන්න */
-  background-color: #0f172a; /* නැවත අඳුරු පැහැයක් ලබා දී බලන්න */
+  @apply bg-white;
+ //background-color: #0f172a; /* නැවත අඳුරු පැහැයක් ලබා දී බලන්න */
 }
 
 main {
